@@ -1,6 +1,6 @@
 # Rock Paper Scissors in C
 
-A console-based Rock Paper Scissors game built in C. This was my first programming project, inspired by a lecture on pseudo-random number generation (rand() and srand()). I turned that classroom concept into an interactive terminal game, which my professor later asked me to submit as a formal code document.
+A terminal-based Rock Paper Scissors game built in C. This was my first programming project, inspired by a lecture on pseudo-random number generation (rand() and srand()). I turned that classroom concept into an interactive terminal game, which my professor later asked me to submit as a formal code document.
 
 # ✦ Technologies
 
