@@ -4,17 +4,17 @@ A console-based Rock Paper Scissors game built in C. This was my first programmi
 
 # ✦ Technologies
 
-• C
-• Standard Libraries (stdio.h, stdlib.h, time.h)
-• GCC Compiler
+- C
+- Standard Libraries (stdio.h, stdlib.h, time.h)
+- GCC Compiler
 
 
 # ◈ Features
 
-• Time-seeded random number generation (srand(time(0))) for unpredictable computer moves
-• Clean console prompts and instant round-by-round results
-• Modular functions and conditional logic to handle win, loss, and draw states
-• Lightweight terminal gameplay that runs smoothly on any system
+- Time-seeded random number generation (srand(time(0))) for unpredictable computer moves
+- Clean console prompts and instant round-by-round results
+- Modular functions and conditional logic to handle win, loss, and draw states
+- Lightweight terminal gameplay that runs smoothly on any system
 
 
 #  ◎ The Process
