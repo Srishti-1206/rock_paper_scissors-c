@@ -11,9 +11,9 @@ A terminal-based Rock Paper Scissors game built in C. This was my first programm
 
 # ◈ Features
 
-- Time-seeded random number generation (srand(time(0))) for unpredictable computer moves
+- Time-seeded random number generation srand(time(NULL)) for unpredictable computer moves
 - Clean console prompts and instant round-by-round results
-- Modular functions and conditional logic to handle win, loss, and draw states
+- Interactive replay loop and conditional logic to handle win, loss, and draw states
 - Lightweight terminal gameplay that runs smoothly on any system
 
 
