@@ -46,7 +46,10 @@ I built this right after sitting in a lecture where we learned how pseudo-random
 # ▣ Preview
 
 
-https://github.com/user-attachments/assets/4dd7809b-8984-4b35-936b-27dbb49cb295
+
+
+https://github.com/user-attachments/assets/8a250c97-c605-4817-8339-2900226b7c8b
+
 
 
 
